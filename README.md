@@ -4,7 +4,7 @@ In this project I have applied K-means from scratch in [Mall Customer](https://w
 
 <img src="visula.jpg"/>
 
-This image is just the final result after the clustering the data. [Click here](https://mall-customer-pramish-bhusal.streamlit.app/) to see full anylais of the dataset.
+This image is just the final result after the clustering the data. [Click here](https://mall-customer.prit.hackclub.app/) to see full anylais of the dataset.
 
 ## Small intro to K-means
 
