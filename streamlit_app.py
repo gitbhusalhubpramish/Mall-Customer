@@ -4,7 +4,7 @@ import kagglehub
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Mall customer K-means", page_icon="dataset_cover.jpg")
+st.set_page_config(page_title="Mall customer K-means", page_icon="dataset-cover.jpg")
 
 path = kagglehub.dataset_download("shwetabh123/mall-customers", path="Mall_Customers.csv")
 
